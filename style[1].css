@@ -7,7 +7,7 @@ body {
 }
 
 .my-work {
-  max-width: 401px;
+  max-width: 1000px;
   margin: 10 auto;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
